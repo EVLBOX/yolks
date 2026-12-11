@@ -12,6 +12,7 @@ In Pterodactyl, an **egg** imports a **yolk** — the Docker image that provides
 |-------|------|--------|------|
 | `evlbox/wine-dotnet6` | `wine_latest` (Wine 11.0) | .NET 6 Desktop Runtime | `docker pull ghcr.io/evlbox/wine-dotnet6:latest` |
 | `evlbox/steamcmd` | `debian:trixie-slim` | GE-Proton 11-9 + steamcmd, Enshrouded 1.0 fix | `docker pull ghcr.io/evlbox/steamcmd:proton_ge11` |
+| `evlbox/hytale` | `pterodactyl/yolks:java_25` | Hytale entrypoint that survives a failed update check ([details](hytale/README.md)) | `docker pull ghcr.io/evlbox/hytale:latest` |
 
 ## Usage
 
